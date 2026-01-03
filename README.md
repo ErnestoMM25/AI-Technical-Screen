@@ -1,4 +1,4 @@
-# 🤖 Thoughtful AI Support Agent
+# Thoughtful AI Support Agent
 
 A simple customer support AI Agent built for Thoughtful AI using Streamlit.
 
